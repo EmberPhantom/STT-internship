@@ -1,0 +1,9 @@
+plan.md
+venv/
+.env
+transcripts/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.DS_Store
